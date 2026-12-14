@@ -1,0 +1,18 @@
+
+/* Match the compact related-product cards from the product detail page. */
+main .solution-recommended{box-sizing:border-box;width:100%;padding-top:16px}
+main .solution-recommended>div:first-child{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+main .solution-recommended h2{font-size:1.25rem!important;line-height:1.4!important;font-weight:600!important;color:#0f172a}
+main .solution-recommended .related-products-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px;scrollbar-width:none}
+main .solution-recommended .related-product-card{box-sizing:border-box;flex:0 0 auto;width:36%;min-width:120px;scroll-snap-align:start}
+main .solution-recommended .related-product-card__media{display:block;position:relative;aspect-ratio:1414/2000;overflow:hidden}
+main .solution-recommended .related-product-card__image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+main .solution-recommended .related-product-card__body{box-sizing:border-box;display:flex;flex-direction:column;min-height:76px;height:auto;padding:10px}
+main .solution-recommended .related-product-card__body h3{font-size:9px!important;font-weight:500!important;line-height:1.35!important;color:#1e293b;overflow-wrap:anywhere}
+main .solution-recommended a{color:#054097;text-decoration:none}
+main .solution-recommended a:hover{color:#1686c5}
+main .solution-recommended .related-product-card__body>a{margin-top:auto;padding-top:4px;font-size:10px}
+@media(min-width:640px){main .solution-recommended .related-product-card{width:23%}main .solution-recommended .related-product-card__body h3{font-size:10px!important}main .solution-recommended .related-product-card__body>a{font-size:12px}}
+@media(min-width:768px){main .solution-recommended h2{font-size:1.5rem!important}main .solution-recommended .related-product-card{width:18%}main .solution-recommended .related-product-card__body h3{font-size:12px!important}}
+@media(min-width:1024px){main .solution-recommended .related-product-card{width:15.5%}}
+@media(prefers-reduced-motion:reduce){main .solution-recommended .related-product-card:hover,main .solution-recommended .related-product-card:hover img{transform:none}}
