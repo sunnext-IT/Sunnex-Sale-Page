@@ -176,8 +176,8 @@
 #catalog .home-catalog-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;min-width:0}
 #catalog .home-catalog-intro p{min-width:0;text-align:left;line-height:1.8}
 #catalog .home-catalog-intro a{align-self:flex-end}
-#home-solar-filtration .home-filtration-heading{max-width:none;width:100%;margin-inline:0}
-#home-solar-filtration .home-filtration-heading h2{width:100%;max-width:none;font-size:clamp(1.65rem,2.65vw,2.5rem);line-height:1.4;white-space:normal;word-break:normal;overflow-wrap:anywhere}
+#home-solar-filtration .home-filtration-heading{max-width:none;width:100%;margin-inline:0;text-align:left}
+#home-solar-filtration .home-filtration-heading h2{width:100%;max-width:none;text-align:left;font-weight:600;margin-top:.75rem;font-size:clamp(1.65rem,2.65vw,2.5rem);line-height:1.4;white-space:normal;word-break:normal;overflow-wrap:anywhere}
 #home-solar-filtration .home-filtration-heading p{text-align:left;max-width:none;line-height:1.85}
 .home-split-section{box-sizing:border-box;width:100%;border-top:1px solid #e2e8f0;padding-block:clamp(36px,5vw,70px)}
 .home-split-white{background:#fff}
@@ -193,6 +193,17 @@
 #home-faq-section #faq{margin-top:0}
 @media(max-width:767px){#catalog .home-catalog-intro{align-items:flex-start;flex-direction:column;gap:10px}#catalog .home-catalog-intro a{align-self:flex-start}.home-split-heading{margin-bottom:18px}}
 @media(max-width:639px){.home-split-inner{padding-inline:16px}#home-solar-filtration .home-filtration-heading h2{font-size:1.6rem}.home-split-heading h2{font-size:1.5rem}}
+</style>
+<style id="home-open-pump-layout-style">
+/* Match the left-aligned industry heading and remove boxed treatment. */
+#home-solar-filtration .home-filtration-heading .section-eyebrow{display:inline-block;text-align:left}
+#home-solar-filtration .home-pump-guide{max-width:none;width:100%}
+#home-solar-filtration .home-pump-overview{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;gap:clamp(20px,3.5vw,44px)}
+#home-pump-selection .home-split-inner{max-width:1280px}
+#home-pump-selection .home-pump-zigzag{gap:clamp(28px,4vw,56px)}
+#home-pump-selection .home-pump-zigzag-row{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;gap:clamp(22px,3.5vw,44px)}
+@media(max-width:1023px){#home-solar-filtration .home-pump-overview{gap:20px}}
+@media(max-width:767px){#home-pump-selection .home-pump-zigzag-row,#home-pump-selection .home-pump-zigzag-row--reverse{gap:16px}#home-pump-selection .home-pump-zigzag{gap:32px}#home-solar-filtration .home-pump-overview{gap:16px}}
 </style>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased" id="top">
@@ -337,7 +348,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <p>แผงโซล่าเซลล์ผลิตพลังงานตามสภาพแสง ชุดควบคุมจัดการพลังงานให้เหมาะกับปั๊ม แล้วส่งน้ำไปยังแปลงเกษตร ถังพัก หรือระบบกรอง ระบบที่สูบน้ำกลางวันและเก็บน้ำไว้ใช้ภายหลังอาจไม่ต้องใช้แบตเตอรี่ หากต้องใช้งานช่วงแสงน้อยหรือกลางคืน ควรประเมินแหล่งไฟสำรองและอินเวอร์เตอร์ Hybrid ที่รองรับตามรุ่นและลักษณะงาน</p>
       <a class="home-pump-link" href="articles/solar-water-filtration-system/">อ่านเพิ่มเติม: ปั๊มน้ำโซล่าเซลล์สำหรับประปาหมู่บ้านและงานเกษตร</a>
     </div>
-    <div class="home-pump-media"><img src="assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-640w.webp" srcset="assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-320w.webp 320w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-640w.webp 640w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-960w.webp 960w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-1440w.webp 1440w" sizes="(max-width: 639px) calc(100vw - 64px), (max-width: 767px) calc(100vw - 88px), (max-width: 1023px) calc(100vw - 96px), 460px" width="1440" height="810" alt="ระบบปั๊มน้ำโซล่าเซลล์พร้อมอินเวอร์เตอร์ Sunnex และปั๊มหอยโข่ง SUPER PUMP" loading="lazy" decoding="async"/></div>
+    <div class="home-pump-media"><img src="assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-640w.webp" srcset="assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-320w.webp 320w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-640w.webp 640w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-960w.webp 960w, assets/images/articles/solar-pump-village-agriculture/sunnex-solar-pump-village-agriculture-1440w.webp 1440w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(100vw - 48px), (max-width: 1279px) 46vw, 580px" width="1440" height="810" alt="ระบบปั๊มน้ำโซล่าเซลล์พร้อมอินเวอร์เตอร์ Sunnex และปั๊มหอยโข่ง SUPER PUMP" loading="lazy" decoding="async"/></div>
   </div>
 </section></div></section>
 <section id="home-pump-selection" aria-labelledby="home-pump-selection-title" class="home-split-section home-split-white"><div class="home-pump-guide home-split-inner">
@@ -354,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a class="home-pump-link" href="products/solar-water-pump/mobile-solar-water-pump/">ดูชุดสูบน้ำเคลื่อนที่</a>
       </div>
       <figure class="home-pump-zigzag-media">
-        <img src="assets/images/home/pump-guide/mobile-solar-pump-960w.webp" srcset="assets/images/home/pump-guide/mobile-solar-pump-480w.webp 480w, assets/images/home/pump-guide/mobile-solar-pump-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 64px), (max-width: 1023px) 38vw, 480px" width="960" height="540" alt="ภาพจำลองชุดปั๊มน้ำโซล่าเซลล์เคลื่อนที่พร้อมแผงบนรถพ่วงริมแปลงนา" loading="lazy" decoding="async"/>
+        <img src="assets/images/home/pump-guide/mobile-solar-pump-960w.webp" srcset="assets/images/home/pump-guide/mobile-solar-pump-480w.webp 480w, assets/images/home/pump-guide/mobile-solar-pump-960w.webp 960w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 44vw, (max-width: 1279px) 46vw, 600px" width="960" height="540" alt="ภาพจำลองชุดปั๊มน้ำโซล่าเซลล์เคลื่อนที่พร้อมแผงบนรถพ่วงริมแปลงนา" loading="lazy" decoding="async"/>
         
       </figure>
     </article>
@@ -366,7 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a class="home-pump-link" href="products/water-pumps/submersible-pump/">ดูปั๊มซับเมอร์สและปั๊มบาดาล</a>
       </div>
       <figure class="home-pump-zigzag-media">
-        <img src="assets/images/home/pump-guide/submersible-borehole-pump-960w.webp" srcset="assets/images/home/pump-guide/submersible-borehole-pump-480w.webp 480w, assets/images/home/pump-guide/submersible-borehole-pump-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 64px), (max-width: 1023px) 38vw, 480px" width="960" height="540" alt="ภาพจำลองปั๊มซับเมอร์สสแตนเลสใกล้บ่อบาดาลและถังพักน้ำ" loading="lazy" decoding="async"/>
+        <img src="assets/images/home/pump-guide/submersible-borehole-pump-960w.webp" srcset="assets/images/home/pump-guide/submersible-borehole-pump-480w.webp 480w, assets/images/home/pump-guide/submersible-borehole-pump-960w.webp 960w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 44vw, (max-width: 1279px) 46vw, 600px" width="960" height="540" alt="ภาพจำลองปั๊มซับเมอร์สสแตนเลสใกล้บ่อบาดาลและถังพักน้ำ" loading="lazy" decoding="async"/>
         
       </figure>
     </article>
@@ -378,7 +389,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a class="home-pump-link" href="products/water-pumps/centrifugal-pump/">ดูปั๊มหอยโข่ง SUPER PUMP</a>
       </div>
       <figure class="home-pump-zigzag-media">
-        <img src="assets/images/home/pump-guide/centrifugal-pump-960w.webp" srcset="assets/images/home/pump-guide/centrifugal-pump-480w.webp 480w, assets/images/home/pump-guide/centrifugal-pump-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 64px), (max-width: 1023px) 38vw, 480px" width="960" height="540" alt="ภาพจำลองปั๊มหอยโข่งสำหรับสูบส่งน้ำจากแหล่งน้ำในพื้นที่เกษตร" loading="lazy" decoding="async"/>
+        <img src="assets/images/home/pump-guide/centrifugal-pump-960w.webp" srcset="assets/images/home/pump-guide/centrifugal-pump-480w.webp 480w, assets/images/home/pump-guide/centrifugal-pump-960w.webp 960w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 44vw, (max-width: 1279px) 46vw, 600px" width="960" height="540" alt="ภาพจำลองปั๊มหอยโข่งสำหรับสูบส่งน้ำจากแหล่งน้ำในพื้นที่เกษตร" loading="lazy" decoding="async"/>
         
       </figure>
     </article>
@@ -390,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <a class="home-pump-link" href="products/solar-water-pump/solar-pump-inverter/">ดูอินเวอร์เตอร์โซลาร์ปั๊ม</a>
       </div>
       <figure class="home-pump-zigzag-media">
-        <img src="assets/images/home/pump-guide/solar-pump-inverter-960w.webp" srcset="assets/images/home/pump-guide/solar-pump-inverter-480w.webp 480w, assets/images/home/pump-guide/solar-pump-inverter-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 64px), (max-width: 1023px) 38vw, 480px" width="960" height="540" alt="ภาพจำลองอินเวอร์เตอร์โซลาร์ปั๊มและระบบปั๊มน้ำ AC ในโรงสูบน้ำ" loading="lazy" decoding="async"/>
+        <img src="assets/images/home/pump-guide/solar-pump-inverter-960w.webp" srcset="assets/images/home/pump-guide/solar-pump-inverter-480w.webp 480w, assets/images/home/pump-guide/solar-pump-inverter-960w.webp 960w" sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 44vw, (max-width: 1279px) 46vw, 600px" width="960" height="540" alt="ภาพจำลองอินเวอร์เตอร์โซลาร์ปั๊มและระบบปั๊มน้ำ AC ในโรงสูบน้ำ" loading="lazy" decoding="async"/>
         
       </figure>
     </article>
